@@ -1,6 +1,6 @@
 {
   "scope": "x_snc_sdk_app",
   "scopeId": "b049d3ae9baf4fd68e6a774483c77515",
-  "name": "ServiceNow SDK App",
+  "name": "Employee Service Center",
   "tsconfigPath": "./src/server/tsconfig.json"
 }
