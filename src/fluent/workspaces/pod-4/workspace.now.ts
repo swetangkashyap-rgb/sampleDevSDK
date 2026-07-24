@@ -16,6 +16,6 @@ Acl({
     localOrExisting: 'Existing',
     type: 'ux_route',
     operation: 'read',
-    roles: ['x_snc_sdk_app.user', 'x_snc_sdk_app.admin'],
+    roles: ['x_snc_sdk_app.user', 'x_snc_sdk_app.admin', 'admin', 'itil', 'canvas_user'],
     name: 'pod-4.*',
 })

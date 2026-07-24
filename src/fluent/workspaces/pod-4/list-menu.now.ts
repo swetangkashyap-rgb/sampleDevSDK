@@ -1,13 +1,13 @@
 import '@servicenow/sdk/global'
 import { Applicability, Role, UxListMenuConfig } from '@servicenow/sdk/core'
 
-const pod4UserRole = Role({
+Role({
     $id: Now.ID['pod4_user_role'],
     name: 'x_snc_sdk_app.user',
     containsRoles: ['canvas_user'],
 })
 
-const pod4AdminRole = Role({
+Role({
     $id: Now.ID['pod4_admin_role'],
     name: 'x_snc_sdk_app.admin',
     containsRoles: ['canvas_admin'],
@@ -16,7 +16,7 @@ const pod4AdminRole = Role({
 export const pod4Applicability = Applicability({
     $id: Now.ID['pod4_applicability'],
     name: 'Pod 4 Workspace Users',
-    roles: [pod4UserRole, pod4AdminRole],
+    roleNames: 'x_snc_sdk_app.user,x_snc_sdk_app.admin,admin,itil,canvas_user',
 })
 
 export const pod4ListConfig = UxListMenuConfig({
